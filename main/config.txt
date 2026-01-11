@@ -1,0 +1,22 @@
+# --- Modbus/Serial Setup ---
+COM14,115200,8,N,1
+
+# --- Image, Command, Delay ---
+
+
+menu.png, ts inject_touch 60 68, 2
+serv_tech.png, ts inject_touch 60 450, 2
+7.png, ts inject_touch 400 480, 2
+3.png, ts inject_touch 600 350, 2
+7.png, ts inject_touch 400 480, 2
+8.png, ts inject_touch 480 500, 2
+ok.png, ts inject_touch 500 530, 2
+home.png, ts inject_touch 900 68, 2
+
+options.png, ts inject_touch 950 490, 2
+away_mode.png, ts inject_touch 900 180, 2
+quiet_mode.png, ts inject_touch 900 250, 2
+cont_fan.png, ts inject_touch 900 300, 2
+turbo_mode.png, ts inject_touch 900 350, 2
+close.png, ts inject_touch 950 490, 2
+away_icon, ,2
